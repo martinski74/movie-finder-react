@@ -1,5 +1,5 @@
 
-## Demo app here - https://movie-searche.netlify.app/
+## Demo app here - https://movie-finder-react.martin-dobr45.workers.dev/
 
 ## Available Scripts
 
