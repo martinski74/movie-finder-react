@@ -1,5 +1,5 @@
 
-## [Demo here](https://movie-finder-react.martin-dobr45.workers.dev)
+## [Demo here](https://movie-finder-react.pages.dev)
 
 ## Available Scripts
 
