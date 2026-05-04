@@ -1,3 +1,6 @@
+## Movie Finder React
+
+A simple React app for searching movies and quickly viewing key details from the results.
 
 ## [Demo here](https://movie-finder-react.pages.dev)
 
